@@ -64,6 +64,12 @@ replenish it. After receiving and QA of current production, ADE7763 x20 remains
 the strongest next demand-proven build; CTVT should complete first-article QA
 before a follow-on batch.
 
+The owner confirmed **7 CTVT PMOD units are saleable** from the ten-board batch.
+List them at **$54.95 each**. Against the effective manufacturing cost of
+$21.43, Elecrow's published 5% seller fee leaves approximately **$30.77
+contribution per board** before tax, support, outbound fulfilment, and other
+overhead.
+
 ## Marketplace price positioning
 
 The authenticated Elecrow seller inventory on 2026-11-22 showed:

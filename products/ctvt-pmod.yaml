@@ -37,7 +37,7 @@ description: |
   low-voltage AC measurement input, not a DC power input. This is a
   development board, not a certified energy meter.
 price_usd: 54.95
-stock: 0
+stock: 7
 category: "Energy Monitor"
 tags:
   - energy-monitor
@@ -51,7 +51,10 @@ tags:
   - open-hardware
   - open-source
 tindie_product_id: null
-active: false
+elecrow_draft_id: null
+elecrow_product_id: null
+elecrow_listing_url: null
+active: true
 seller_manufactured: true
 listing_state: "draft"
 ships_from: "Adelaide, South Australia, Australia"
@@ -126,6 +129,9 @@ lifecycle:
   interest_area: "Electronics"
   channel: "None"
   version: "v1"
+  supplier_ref: "20261010041126"
+  quantity: 10
+  unit_cost_usd: 21.43
   review_date: "2027-02-08"
 business_case:
   decision: "Invest"
