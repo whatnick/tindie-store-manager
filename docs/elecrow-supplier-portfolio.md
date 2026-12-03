@@ -68,7 +68,10 @@ The owner confirmed **7 CTVT PMOD units are saleable** from the ten-board batch.
 List them at **$54.95 each**. Against the effective manufacturing cost of
 $21.43, Elecrow's published 5% seller fee leaves approximately **$30.77
 contribution per board** before tax, support, outbound fulfilment, and other
-overhead.
+overhead. Elecrow marketplace product `209231`, submitted from draft `329`,
+was verified as **Disabled / Pending** on 2026-12-03 with seven units and nine
+privacy-safe product and production images. The generated public URL remains
+unavailable until marketplace approval.
 
 ## Marketplace price positioning
 

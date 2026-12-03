@@ -51,12 +51,12 @@ tags:
   - open-hardware
   - open-source
 tindie_product_id: null
-elecrow_draft_id: null
-elecrow_product_id: null
+elecrow_draft_id: "329"
+elecrow_product_id: "209231"
 elecrow_listing_url: null
 active: true
 seller_manufactured: true
-listing_state: "draft"
+listing_state: "pending_review"
 ships_from: "Adelaide, South Australia, Australia"
 shipping:
   domestic:
@@ -124,10 +124,10 @@ images:
   - "https://raw.githubusercontent.com/whatnick/ctvt-pmod/main/docs/images/ctvt-pmod-bottom.png"
 
 lifecycle:
-  stage: "Prototype"
+  stage: "Receive and QA"
   product_line: "Energy monitoring"
   interest_area: "Electronics"
-  channel: "None"
+  channel: "Elecrow"
   version: "v1"
   supplier_ref: "20261010041126"
   quantity: 10
