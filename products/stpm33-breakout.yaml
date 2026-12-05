@@ -36,7 +36,7 @@ description: |
   isolation barrier or certified energy meter and must never be connected
   directly to mains voltage.
 price_usd: 49.95
-stock: 0
+stock: 8
 category: "Energy Monitor"
 tags:
   - energy-monitor
@@ -50,11 +50,11 @@ tags:
   - open-hardware
 tindie_product_id: null
 elecrow_draft_id: "323"
-elecrow_product_id: null
-elecrow_listing_url: null
-active: false
+elecrow_product_id: "209214"
+elecrow_listing_url: "https://www.elecrow.com/stpm33-dual-current-energy-metering-breakout.html"
+active: true
 seller_manufactured: true
-listing_state: "draft"
+listing_state: "published"
 ships_from: "Elecrow"
 shipping: {}
 design_url: "https://github.com/whatnick/STPM3x_Breakout"
@@ -94,7 +94,7 @@ images:
   - "https://raw.githubusercontent.com/whatnick/STPM3x_Breakout/main/hardware/STPM33_Breakout/renders/STPM33_Breakout_bottom.png"
 
 lifecycle:
-  stage: "Production"
+  stage: "Listed"
   product_line: "Energy monitoring"
   interest_area: "Electronics"
   channel: "Elecrow"

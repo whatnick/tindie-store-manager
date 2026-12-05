@@ -11,7 +11,11 @@ tags:
   - breakout
   - open-source
 tindie_product_id: "22134"
+elecrow_draft_id: null
+elecrow_product_id: "209178"
+elecrow_listing_url: null
 active: true
+listing_state: "pending_review"
 
 specs:
   voltage_range: null

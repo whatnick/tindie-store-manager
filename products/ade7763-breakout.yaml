@@ -11,7 +11,11 @@ tags:
   - breakout
   - open-source
 tindie_product_id: "6357"
+elecrow_draft_id: null
+elecrow_product_id: "209179"
+elecrow_listing_url: null
 active: true
+listing_state: "pending_review"
 
 specs:
   voltage_range: null
@@ -31,7 +35,7 @@ lifecycle:
   stage: "Listed"
   product_line: "Energy monitoring"
   interest_area: "Electronics"
-  channel: "Tindie"
+  channel: "Both"
   review_date: "2027-02-08"
 business_case:
   decision: "Invest"

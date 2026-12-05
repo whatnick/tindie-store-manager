@@ -69,9 +69,20 @@ List them at **$54.95 each**. Against the effective manufacturing cost of
 $21.43, Elecrow's published 5% seller fee leaves approximately **$30.77
 contribution per board** before tax, support, outbound fulfilment, and other
 overhead. Elecrow marketplace product `209231`, submitted from draft `329`,
-was verified as **Disabled / Pending** on 2026-12-03 with seven units and nine
-privacy-safe product and production images. The generated public URL remains
-unavailable until marketplace approval.
+was verified as **Enabled / Approved** on 2026-12-05 with seven units at
+[`ctvt-pmod-24-bit-voltage-current-adc.html`](https://www.elecrow.com/ctvt-pmod-24-bit-voltage-current-adc.html).
+
+The same authenticated marketplace audit verified:
+
+- STPM33 product `209214` is **Enabled / Approved** with eight salable units
+  at $49.95.
+- ADE7763 product `209179` is **Disabled / Pending** with two units staged at
+  $25.00.
+- MCP39F511 product `209178` is **Disabled / Pending** with zero stock; its
+  staged price was corrected from $25.00 to the approved $29.95.
+- Gamepad PMOD product `209238`, submitted from draft `330`, is
+  **Disabled / Pending** with eight units at $25.00, seven product photos, and
+  pre-loaded or unloaded firmware choices.
 
 ## Marketplace price positioning
 

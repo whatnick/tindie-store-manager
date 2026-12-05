@@ -53,10 +53,10 @@ tags:
 tindie_product_id: null
 elecrow_draft_id: "329"
 elecrow_product_id: "209231"
-elecrow_listing_url: null
+elecrow_listing_url: "https://www.elecrow.com/ctvt-pmod-24-bit-voltage-current-adc.html"
 active: true
 seller_manufactured: true
-listing_state: "pending_review"
+listing_state: "published"
 ships_from: "Adelaide, South Australia, Australia"
 shipping:
   domestic:
@@ -124,7 +124,7 @@ images:
   - "https://raw.githubusercontent.com/whatnick/ctvt-pmod/main/docs/images/ctvt-pmod-bottom.png"
 
 lifecycle:
-  stage: "Receive and QA"
+  stage: "Listed"
   product_line: "Energy monitoring"
   interest_area: "Electronics"
   channel: "Elecrow"
